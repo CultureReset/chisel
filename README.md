@@ -1,11 +1,24 @@
-> **CultureReset fork of [jpillora/chisel](https://github.com/jpillora/chisel).** A fast TCP/UDP tunnel over HTTP.
->
-> - **Why it is here:** The pinned source behind NODE's `node-tunnel` component, which builds chisel from a fixed commit instead of downloading a binary.
-> - **Does anything run from it:** No service runs from this fork directly.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/jpillora/chisel).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of [jpillora/chisel](https://github.com/jpillora/chisel). A fast TCP/UDP tunnel over HTTP.
+
+- **Why it is here:** The pinned source behind NODE's `node-tunnel` component, which builds chisel from a fixed commit instead of downloading a binary.
+- **Does anything run from it:** No service runs from this fork directly.
+- **License:** MIT, from upstream.
+
+### What this fork changes
+
+Compared with upstream `master` (checked 2026-12-07), the default branch `master` has 1 CultureReset commit and is 0 upstream commits behind:
+
+- `21c83f3` (2026-11-11) "docs: add a clear README of what this repo is and how it works". This added an 11-line "CultureReset fork" banner at the top of `README.md`. No code, config or other files changed. This section replaces that banner.
+
+The default branch has **no code changes**. Everything below this section is upstream's code and README as of the last sync.
+
+- The other branches on this fork (`encrypt`, `go120`, `udp`, `wip`, `dependabot/*` and others) are upstream's own branches, carried over by the fork. None has CultureReset commits.
+
+**Last month (since 2026-11-07):** `21c83f3` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use [upstream](https://github.com/jpillora/chisel). The upstream README follows unchanged.
 
 ---
 
